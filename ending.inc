@@ -43,6 +43,7 @@ evening:
  lda camera+1
  sta $210d
  rep #$20
+ jsr sunset
  jsr dusk
  jsr waterwarp
  jsr buttons
@@ -210,6 +211,7 @@ map2:
  rep #$20
 .endmacro
 cityload:
+ write16 lastSun,$ffff
  sep #$20
  write8 $2100,128
  write8 $2115,128
@@ -449,7 +451,7 @@ sentence:
  cmp #1500
  bcc nothingelse
  ldx #160
- ldy #$640
+ ldy #$680
  jsr line32
 nothingelse:
  rts
@@ -1222,4 +1224,57 @@ apparition:
  write8 $2115,128
  rep #$20
 noapparition:
+ rts
+
+; Sunset tile strip, seven tiles across by nine high. Schedule one row
+; group every 96 refreshes. Use only the first two movements for motion.
+lastSun=$1e20
+sunset:
+ lda mv
+ cmp #8
+ beq sunexit
+ cmp #2
+ bcs gone
+ lda clock
+ ldx mv
+ beq :+
+ clc
+ adc #2700
+:
+ ldx #0
+sunstep:
+ cmp #96
+ bcc readySun
+ sec
+ sbc #96
+ inx
+ bra sunstep
+gone:
+ ldx #47
+readySun:
+ cpx lastSun
+ beq sunexit
+ stx lastSun
+ txa
+ xba
+ lsr
+ clc
+ adc #$c000
+ sta $4302
+ write16 $4304,$87
+ write16 $4300,$1801
+ ldx #$40d2
+sunrow:
+ stx $2116
+ write16 $4305,14
+ sep #$20
+ write8 $420b,1
+ rep #$20
+ txa
+ clc
+ adc #32
+ tax
+ cpx #$41f2
+ bcc sunrow
+sunexit:
  rts

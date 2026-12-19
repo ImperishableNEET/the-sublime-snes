@@ -24,8 +24,8 @@ def openmovie(name,skip):
 def closemovie():
  global movie
  movie.stdin.close();assert movie.wait()==0;movie=None
- Path('track.pcm').write_bytes(b''.join(snd))
- sp.run(['ffmpeg','-loglevel','error','-y','-i',clip+'.mp4','-f','s16le','-ar',str(round(sr)),'-ac','2','-i','track.pcm','-c:v','copy','-c:a','aac','-b:a','160k','-movflags','+faststart','../outputs/'+clip+'.mp4'],check=True)
+ Path(clip+'.pcm').write_bytes(b''.join(snd))
+ sp.run(['ffmpeg','-loglevel','error','-y','-i',clip+'.mp4','-f','s16le','-ar',str(round(sr)),'-ac','2','-i',clip+'.pcm','-c:v','copy','-c:a','aac','-b:a','160k','-movflags','+faststart','../outputs/'+clip+'.mp4'],check=True)
 def go(n=1,k=-1):
  global key,frame
  key=k
@@ -98,4 +98,3 @@ tap(96)
 for i in range(9):tap(3)
 check(mem(96)==9,'Let there be light')
 tap(0);go(15)
-

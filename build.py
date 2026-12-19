@@ -1099,10 +1099,12 @@ for y in range(224):
  p.line((0,y,255,y),col)
 for j in range(28):
  x=rng.randrange(256);y=rng.randrange(9,86);p.line((x,y,x+rng.randrange(7,50),y),min(8,3+y//17))
+sky=city.copy()
 p.ellipse((151,48,196,93),9)
 for y in range(77,94,4):p.line((148,y,200,y),7)
+roof=[]
 for x in range(0,256,8):
- h=rng.randrange(86,118);p.rectangle((x,h,x+7,128),4)
+ h=rng.randrange(86,118);roof.append(h);p.rectangle((x,h,x+7,128),4)
 for j in range(260):
  x=rng.randrange(256);y=rng.randrange(130,185);p.line((x,y,x+rng.randrange(2,14),y),rng.choice([6,8]) if abs(x-171)<(y-117)*.57 else rng.choice([2,3,11,12]))
 for x,w,h in [(0,24,49),(26,18,81),(46,16,64),(61,19,98),(83,19,75),(107,12,94),(213,16,69),(232,24,40),(200,12,91)]:
@@ -1143,10 +1145,41 @@ def tiledata(pic):
   layout[j*2:j*2+2]=W(cache[key])
  return gfx,layout
 gfx,layout=tiledata(city);print('City',len(gfx)//32);assert len(gfx)<=30720
+# Reuse skyline tiles for a setting disc. Keep the morning map untouched.
+lookup={bytes(gfx[i:i+32]):i//32 for i in range(0,len(gfx),32)}
+sunmaps=bytearray()
+for phase in range(48):
+ shift=round(phase*63/47)
+ frame=sky.copy();brush=ImageDraw.Draw(frame)
+ brush.ellipse((151,48+shift,196,93+shift),9)
+ for yy in range(77,118,4):
+  for xx in range(151,197):
+   if frame.getpixel((xx,yy))==9:brush.point((xx,yy),7)
+ for xx in range(144,200):
+  h=roof[xx//8]
+  frame.paste(city.crop((xx,h,xx+1,120)),(xx,h))
+ for tile in tiles(frame.crop((144,48,200,120))):
+  key=planar(tile,4)
+  if key not in lookup:
+   if len(gfx)==768*32:gfx+=bytes(64*32) # BG3 constellation
+   lookup[key]=len(gfx)//32;gfx+=key
+  sunmaps+=W(lookup[key])
+ sunmaps+=bytes(2)
+print('Sun tiles',len(gfx)//32,'roof',roof[18:25])
+assert len(gfx)<=30720 and len(sunmaps)==6144
+assert not any(rom[7*32768+0x4000:7*32768+0x6000])
+put(7,sunmaps,0x4000)
 put(31,layout+gfx)
 # BG2 overlay. Glyph offset zero / actors from 128 / moving lamps at 400.
 atlas2=Image.new('L',(128,64));g=ImageDraw.Draw(atlas2)
-for n in range(32,128):g.text((n%16*8,n//16*8),chr(n),15,font(10),anchor='lt')
+# Indexed tiles require binary coverage. Keep a six-row ascent plus two descender rows.
+face=font(10)
+for n in range(32,128):
+ glyph=Image.new('L',(8,8))
+ pen=ImageDraw.Draw(glyph);pen.fontmode='1'
+ pen.text((1,6),chr(n),15,face,anchor='ls')
+ atlas2.paste(glyph,(n%16*8,n//16*8))
+assert set(atlas2.tobytes())=={0,15}
 overlay=bytearray(b''.join(planar(a,4) for a in tiles(atlas2)))
 for j in range(18):
  actor=Image.new('L',(24,32));pen=ImageDraw.Draw(actor)
@@ -1356,7 +1389,7 @@ for j in range(16):
 Path('extraart.dat').write_bytes(b''.join(planar(a,4) for a in tiles(extras)))
 
 cuts=[(254,16),(0,12),(1,12),(4,8),(6,8),(7,8),(8,12),(10,8),(11,8),(13,8),(16,8),(17,8),(20,8),(23,8),(24,8),(25,8),(26,8),(27,16),(28,8),(29,8),(30,8),(31,8),(32,44),
-(34,12),(35,8),(36,8),(37,8),(38,12),(39,12),(40,12),(41,8),(42,12),(43,20),
+(34,8),(35,4),(36,4),(37,4),(38,4),(39,4),(40,4),(41,8),(42,8),(43,16),
 (45,12),(46,8),(47,8),(48,8),(49,12),(50,16),(51,8),(52,12),(53,8),(55,8),(56,12),(57,8),(58,8),(59,8),(60,8),(61,8),(62,12),(63,16),(64,16)]
 score=bytearray()
 for cut,length in cuts:
@@ -1401,9 +1434,3 @@ Path('Performance.sfc' if show else 'Live9.sfc' if direct else 'TheSublime.sfc')
 
 
 print(len(banks),len(code))
-
-
-
-
-
-

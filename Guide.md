@@ -6,7 +6,7 @@ A Super Nintendo Demonstration
 
 Load **Performance.sfc** in an NTSC SNES emulator with a standard controller in port 1 and stereo audio enabled. Let the title clear by itself. The opening follows the music automatically. When the clock stops, press **A three separate times** or choose **B** to stay. Let the morning linger for both lines. Left and Right pan the camera. Reset to start the performance again.
 
-**Performance.mp4** is the complete 4 minute 55 second capture with controller input for the three declarations. The FLAC contains the same run's stereo console audio, including the silences. The video keeps every other refresh, so alternating patterns and fine colors are best seen on the ROM. Expect fast motion and high contrast.
+**Performance.mp4** is the complete 4 minute 46 second capture with controller input for the three declarations. B is worth a second run. **Stay.mp4** records that choice. Performance.flac contains the first recording’s stereo console audio, including the silences. The video keeps every other refresh, so alternating patterns and fine colors are best seen on the ROM. Expect fast motion and high contrast.
 
 ## Explore
 
@@ -35,4 +35,5 @@ For the optional capture suite put snes9x_libretro.dll beside verify.py, put ffm
     python checkending.py stay
     python checkending.py
     python performance.py
-    ffmpeg -f s16le -ar 32040 -ac 2 -i track.pcm -c:a flac Performance.flac
+    python performance.py stay
+    ffmpeg -f s16le -ar 32040 -ac 2 -i Performance.pcm -c:a flac Performance.flac
