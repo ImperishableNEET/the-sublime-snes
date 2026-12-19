@@ -27,7 +27,7 @@ Each cartridge is a standalone 4 MiB FastROM LoROM targeting an ordinary SNES. N
 
 ## Credits
 
-In memory of **Iain M. Banks**. His final Culture novel, ***The Hydrogen Sonata*** (2012), inspired the demo’s ending and its music. The score is an original interpretation of the fictional composition Banks imagined for an eleven-string instrument.
+In memory of **Iain M. Banks**. His final Culture novel, ***The Hydrogen Sonata*** (2012), inspired certain aspects of this demo.
 
 Concept, direction and selection by **Imperishable_NEET**. Developed with OpenAI Codex, which generated the implementation, procedural art, original music and automated tests under that direction. The design conversations preserve the division between prompts, proposals and the shipped experiment.
 
