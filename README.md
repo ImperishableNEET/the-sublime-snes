@@ -38,3 +38,5 @@ This is an independent, unofficial homebrew project. No competition entry or har
 ## License
 
 [MIT License](LICENSE) · Copyright © 2026 ImperishableNEET.
+
+The MIT License covers the entire original project, including the source code, ROMs, music, sound recordings, artwork, videos and documentation. The music and artwork use the same MIT terms as the code. Third-party material remains subject to its own terms.
