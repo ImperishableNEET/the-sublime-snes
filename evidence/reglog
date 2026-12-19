@@ -1,0 +1,171 @@
+AV 60.098811862348406 32040.0
+PASS scene 0
+PASS scene 1
+PASS scene 2
+PASS scene 3
+PASS scene 4
+PASS scene 5
+PASS scene 6
+PASS scene 7
+PASS scene 8
+PASS scene 9
+PASS scene 10
+PASS scene 11
+PASS scene 12
+PASS scene 13
+PASS scene 14
+PASS scene 15
+PASS scene 16
+PASS scene 17
+PASS scene 18
+PASS scene 19
+PASS scene 20
+PASS scene 21
+PASS scene 22
+PASS main wrap
+PASS scene 23
+PASS scene 24
+PASS scene 25
+PASS scene 26
+PASS scene 27
+PASS scene 28
+PASS scene 29
+PASS scene 30
+PASS scene 31
+PASS scene 32
+PASS scene 33
+PASS 8 wrap
+PASS Live9.sfc checksum
+PASS TheSublime.sfc checksum
+Map_LoROMMap
+AV 60.098811862348406 32040.0
+[[4, 4, 1, 0, 0, 0, 0], [4, 4, 1, 0, 0, 0, 0], [4, 4, 1, 0, 0, 0, 0]]
+PASS sealed reservoir
+[[4, 4, 1, 4, 4, 4, 4], [0, 0, 0, 4, 4, 4, 4], [0, 0, 1, 0, 0, 0, 0]]
+PASS water crosses breach
+PASS receiver recombined RGB
+PASS six separate switches
+Map_LoROMMap
+AV 60.098811862348406 32040.0
+PASS 9 chord outside 8 does not unlock
+PASS 8
+PASS 9
+PASS hold
+PASS live yaw
+PASS live pitch
+PASS live dolly
+rate [34, 304, 171, 33.8]
+rate [35, 181, 181, 60.1]
+rate [36, 245, 181, 44.4]
+rate [37, 181, 181, 60.1]
+rate [38, 376, 181, 28.9]
+rate [39, 315, 181, 34.5]
+rate [40, 541, 181, 20.1]
+rate [41, 185, 181, 58.8]
+rate [42, 241, 241, 60.1]
+rate [43, 489, 181, 22.2]
+rate [44, 198, 181, 54.9]
+PASS Mode 9 wrap
+Map_LoROMMap
+AV 60.098811862348406 32040.0
+PASS 9 chord outside 8 does not unlock
+PASS 8
+PASS 9
+PASS 10
+PASS Mode 10 chapter 1
+PASS Mode 10 chapter 2
+PASS Mode 10 chapter 3
+PASS Mode 10 chapter 4
+PASS Mode 10 chapter 5
+PASS Mode 10 chapter 6
+PASS Mode 10 chapter 7
+PASS Mode 10 chapter 8
+PASS wall in front
+PASS iso
+PASS isometric dig
+PASS same opening in walk
+PASS walk into opening
+PASS same void in slice
+PASS place
+PASS Mode 10 chapter 9
+PASS Mode 10 chapter 10
+PASS Mode 11 chapter 1
+PASS Mode 11 chapter 2
+PASS Mode 11 chapter 3
+PASS Mode 11 chapter 4
+PASS Mode 11 chapter 5
+PASS Mode 11 chapter 6
+PASS Mode 11 chapter 7
+PASS Mode 11 chapter 8
+rays tests reflected 802 1313 162
+PASS secondary rays
+PASS camera
+PASS Mode 11 chapter 9
+PASS 32 spp
+PASS Mode 11 chapter 10
+PASS 11 exit
+PASS 10 exit
+PASS 9 exit
+Map_LoROMMap
+AV 60.098811862348406 32040.0
+PASS 9 chord outside 8 does not unlock
+PASS 8
+PASS 9
+PASS 10
+PASS Let there be light
+PASS SPC700 IPL upload
+PASS Declaration
+PASS fork
+palette observed 32768
+string 0 peak 219.05 dB -10.66
+string 1 peak 234.75 dB -10.22
+string 2 peak 250.21 dB -5.07
+string 3 peak 265.91 dB -7.96
+string 4 peak 281.61 dB -10.51
+string 5 peak 302.46 dB -10.39
+string 6 peak 321.34 dB -6.67
+string 7 peak 342.44 dB -6.94
+string 8 peak 364.76 dB -5.85
+string 9 peak 388.31 dB -6.22
+string 10 peak 413.58 dB 0.0
+quiet peak 1
+PASS morning exit
+PASS warm replay
+Map_LoROMMap
+AV 60.098811862348406 32040.0
+PASS 9 chord outside 8 does not unlock
+PASS 8
+PASS 9
+PASS 10
+PASS Let there be light
+PASS SPC700 IPL upload
+Evening 2674
+Presences 1800
+PASS Declaration
+PASS Declaration 1
+PASS Declaration 2
+PASS Declaration 3
+PASS fork
+Aftermath 1800
+pose check 55 [np.int64(40156), np.int64(0), np.int64(40156), np.int64(46710)]
+PASS 55 exact projected rasters
+Cues [[7120, 0, 104, 7120], [7144, 1, 106, 7144], [7168, 2, 108, 7168]] [[8368, 52, 208, 8368], [8392, 53, 210, 8392], [8416, 54, 212, 8416]]
+PASS 55 sequential cue IDs
+PASS 24 frame spacing
+PASS 2 APU events per cue
+palette observed 32768
+string 0 peak 219.05 dB -10.67
+string 1 peak 234.75 dB -10.22
+string 2 peak 250.21 dB -5.07
+string 3 peak 265.91 dB -7.96
+string 4 peak 281.61 dB -10.52
+string 5 peak 302.46 dB -10.39
+string 6 peak 321.34 dB -6.67
+string 7 peak 342.44 dB -6.94
+string 8 peak 364.76 dB -5.85
+string 9 peak 388.31 dB -6.22
+string 10 peak 413.58 dB 0.0
+quiet peak 1
+PASS morning exit
+PASS warm replay
+Map_LoROMMap
