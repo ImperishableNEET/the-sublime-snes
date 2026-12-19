@@ -2,11 +2,11 @@
 
 ![The opening title on SNES](docs/images/title.png)
 
-**Experimental SNES demo Â· Work in progress Â· Feedback welcome**
+**Experimental SNES demo · Work in progress · Feedback welcome**
 
-What else could you make the Super Nintendo do after Mode 7? This started as a tour of the eight background modes and turned into an experiment in how far the same hardware could carry that question. Some sequences work better as technical studies than as finished scenes. Iâ€™m sharing this build so people can play it, read the code and tell me where the idea comes through.
+What else could you make the Super Nintendo do after Mode 7? This started as a tour of the eight background modes and turned into an experiment in how far the same hardware could carry that question. Some sequences work better as technical studies than as finished scenes. I’m sharing this build so people can play it, read the code and tell me where the idea comes through.
 
-[**Watch the performance**](https://github.com/ImperishableNEET/the-sublime-snes/releases/download/v0.2.0-experimental/Performance.mp4) Â· [**Download the ROMs and guides**](https://github.com/ImperishableNEET/the-sublime-snes/releases/download/v0.2.0-experimental/Cartridges.zip) Â· [All recordings and source](https://github.com/ImperishableNEET/the-sublime-snes/releases/tag/v0.2.0-experimental)
+[**Watch the performance**](https://github.com/ImperishableNEET/the-sublime-snes/releases/download/v0.2.0-experimental/Performance.mp4) · [**Download the ROMs and guides**](https://github.com/ImperishableNEET/the-sublime-snes/releases/download/v0.2.0-experimental/Cartridges.zip) · [All recordings and source](https://github.com/ImperishableNEET/the-sublime-snes/releases/tag/v0.2.0-experimental)
 
 ## First viewing
 

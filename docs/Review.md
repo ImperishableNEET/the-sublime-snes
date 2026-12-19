@@ -1,4 +1,4 @@
-# Review guide â€¢ spoilers
+# Review guide • spoilers
 
 For an unprompted reaction watch the performance before reading the design archive. If reviewing via an AI assistant, distinguish code inspection from execution and include filenames, labels or timestamps for each finding. A good review can disagree with the archived conversation.
 
@@ -23,7 +23,7 @@ For an unprompted reaction watch the performance before reading the design archi
 
 ## Evidence from this build
 
-[First performance log](../evidence/runlog) · [Second performance log](../evidence/staylog) Â· [Regression log](../evidence/reglog) Â· [Renderer timings](../evidence/metrics.json) Â· [Pairs](../evidence/pairs.csv) Â· [Rotation audit](../evidence/rotation-audit.csv) Â· [Cue frames](../evidence/cue_frames.json)
+[First performance log](../evidence/runlog) · [Second performance log](../evidence/staylog) · [Regression log](../evidence/reglog) · [Renderer timings](../evidence/metrics.json) · [Pairs](../evidence/pairs.csv) · [Rotation audit](../evidence/rotation-audit.csv) · [Cue frames](../evidence/cue_frames.json)
 
 Both performance logs are from 0.2.0. The broader gallery regression log and rendering measurements are retained from 0.1.0.
 
